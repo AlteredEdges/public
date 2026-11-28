@@ -8,6 +8,12 @@ PAGES = [
     ("original-word-sluggers.html", "css/studio.css", "theme-word-slug"),
     ("privacy-policy.html", "css/studio.css", "theme-word-slug"),
     ("privacy_policy.html", "css/studio.css", "theme-word-slug"),
+    ("ws/index.html", "../css/studio.css", "theme-word-slug"),
+    ("ws/support.html", "../css/studio.css", "theme-word-slug"),
+    ("ws/privacy-policy.html", "../css/studio.css", "theme-word-slug"),
+    ("ws/original-word-sluggers.html", "../css/studio.css", "theme-word-slug"),
+    ("ws/word-slug-2-account-deletion.html", "../css/studio.css", "theme-word-slug"),
+    ("ws/invite.html", "../css/studio.css", "theme-word-slug"),
 ]
 
 

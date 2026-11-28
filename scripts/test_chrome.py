@@ -14,6 +14,9 @@ PAGES = [
     ("ws/original-word-sluggers.html", "../css/studio.css", "theme-word-slug"),
     ("ws/word-slug-2-account-deletion.html", "../css/studio.css", "theme-word-slug"),
     ("ws/invite.html", "../css/studio.css", "theme-word-slug"),
+    ("thump/index.html", "../css/studio.css", "theme-thump"),
+    ("thump/support.html", "../css/studio.css", "theme-thump"),
+    ("thump/privacy-policy.html", "../css/studio.css", "theme-thump"),
 ]
 
 

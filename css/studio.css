@@ -1,0 +1,111 @@
+:root {
+  --mint: #78C9B6;
+  --cream: #F7F3DF;
+  --petrol: #1F3C40;
+  --accent: #E7A351;
+  --on-accent: #1F3C40;
+}
+body.theme-word-slug { --accent: #E7A351; --on-accent: #1F3C40; }
+body.theme-thump { --accent: #FFB020; --on-accent: #1F3C40; }
+body.theme-memsmith { --accent: #F5C542; --on-accent: #1F3C40; }
+body.theme-gym-bingo { --accent: #FF8811; --on-accent: #1F3C40; }
+body.theme-pocket-judge { --accent: #4F46E5; --on-accent: #F7F3DF; }
+
+body {
+  margin: 0;
+  background: var(--mint);
+  color: var(--petrol);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  line-height: 1.5;
+}
+h1, h2, h3, .studio-header a, .btn {
+  font-family: Oswald, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.studio-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: var(--cream);
+  color: var(--petrol);
+  border-bottom: 3px solid var(--petrol);
+  padding: 0.75rem 1.25rem;
+  position: sticky;
+  top: 0;
+}
+.studio-header a {
+  color: var(--petrol);
+  font-weight: 700;
+  text-decoration: none;
+}
+.studio-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.4rem;
+}
+.studio-brand img,
+.copyright img {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 999px;
+  object-fit: cover;
+}
+.studio-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.masthead {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-bottom: 3px solid var(--petrol);
+  padding: 3.5rem 1rem 2.5rem;
+  text-align: center;
+}
+.page-section {
+  background: var(--cream);
+  color: var(--petrol);
+  border: 3px solid var(--petrol);
+  box-shadow: 7px 7px 0 var(--petrol);
+  border-radius: 24px;
+  margin: 2rem auto;
+  max-width: 1100px;
+  padding: 1.5rem;
+}
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--on-accent);
+  border: 3px solid var(--petrol);
+  box-shadow: 4px 4px 0 var(--petrol);
+  border-radius: 12px;
+  padding: 0.7rem 1.1rem;
+  text-decoration: none;
+}
+.page-section a {
+  color: var(--petrol);
+}
+.copyright {
+  background: var(--petrol);
+  color: var(--cream);
+  padding: 1.5rem 1rem;
+}
+.copyright a { color: var(--cream); }
+.copyright .container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+img { max-width: 100%; height: auto; }
+.divider-custom { display: none; }

@@ -4,6 +4,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = [
     ("support.html", "css/studio.css", "theme-word-slug"),
+    ("index.html", "css/studio.css", "theme-word-slug"),
+    ("original-word-sluggers.html", "css/studio.css", "theme-word-slug"),
+    ("privacy-policy.html", "css/studio.css", "theme-word-slug"),
+    ("privacy_policy.html", "css/studio.css", "theme-word-slug"),
 ]
 
 

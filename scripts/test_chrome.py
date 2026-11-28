@@ -17,6 +17,9 @@ PAGES = [
     ("thump/index.html", "../css/studio.css", "theme-thump"),
     ("thump/support.html", "../css/studio.css", "theme-thump"),
     ("thump/privacy-policy.html", "../css/studio.css", "theme-thump"),
+    ("memsmith/index.html", "../css/studio.css", "theme-memsmith"),
+    ("memsmith/support.html", "../css/studio.css", "theme-memsmith"),
+    ("memsmith/privacy-policy.html", "../css/studio.css", "theme-memsmith"),
 ]
 
 

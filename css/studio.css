@@ -11,6 +11,10 @@ body.theme-memsmith { --accent: #F5C542; --on-accent: #1F3C40; }
 body.theme-gym-bingo { --accent: #FF8811; --on-accent: #1F3C40; }
 body.theme-pocket-judge { --accent: #4F46E5; --on-accent: #F7F3DF; }
 
+html {
+  scroll-padding-top: 5rem;
+}
+
 body {
   margin: 0;
   background: var(--mint);
@@ -18,7 +22,7 @@ body {
   font-family: "Plus Jakarta Sans", sans-serif;
   line-height: 1.5;
 }
-h1, h2, h3, .studio-header a, .btn {
+h1, h2, h3, .studio-header a {
   font-family: Oswald, sans-serif;
   text-transform: uppercase;
   letter-spacing: 0.02em;
@@ -87,9 +91,10 @@ h1, h2, h3, .studio-header a, .btn {
   box-shadow: 4px 4px 0 var(--petrol);
   border-radius: 12px;
   padding: 0.7rem 1.1rem;
+  font-family: Oswald, sans-serif;
   text-decoration: none;
 }
-.page-section a {
+.page-section a:not(.btn) {
   color: var(--petrol);
 }
 .copyright {
@@ -108,4 +113,6 @@ h1, h2, h3, .studio-header a, .btn {
   gap: 0.75rem;
 }
 img { max-width: 100%; height: auto; }
+.masthead .masthead-avatar { width: 15rem; }
+.portfolio .portfolio-item { max-width: 25rem; }
 .divider-custom { display: none; }

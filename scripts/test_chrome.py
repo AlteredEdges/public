@@ -37,6 +37,9 @@ class ChromeTest(unittest.TestCase):
             self.assertIn(theme, html, path)
             self.assertNotIn("styles.css", html, path)
             self.assertNotIn("fontawesome", html, path)
+            self.assertIn("https://casualtechnologies.dev/", html, path)
+            self.assertNotIn("scripts.js", html, path)
+            self.assertNotIn("bootstrap.bundle", html, path)
 
 
 if __name__ == "__main__":

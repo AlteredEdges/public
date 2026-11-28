@@ -1,0 +1,21 @@
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGES = [
+    ("support.html", "css/studio.css", "theme-word-slug"),
+]
+
+
+class ChromeTest(unittest.TestCase):
+    def test_pages_link_studio_css(self):
+        for path, stylesheet, theme in PAGES:
+            html = (ROOT / path).read_text(encoding="utf-8")
+            self.assertIn(stylesheet, html, path)
+            self.assertIn(theme, html, path)
+            self.assertNotIn("styles.css", html, path)
+            self.assertNotIn("fontawesome", html, path)
+
+
+if __name__ == "__main__":
+    unittest.main()

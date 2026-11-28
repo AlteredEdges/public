@@ -20,6 +20,9 @@ PAGES = [
     ("memsmith/index.html", "../css/studio.css", "theme-memsmith"),
     ("memsmith/support.html", "../css/studio.css", "theme-memsmith"),
     ("memsmith/privacy-policy.html", "../css/studio.css", "theme-memsmith"),
+    ("gb/index.html", "../css/studio.css", "theme-gym-bingo"),
+    ("gb/support.html", "../css/studio.css", "theme-gym-bingo"),
+    ("gb/privacy-policy.html", "../css/studio.css", "theme-gym-bingo"),
 ]
 
 

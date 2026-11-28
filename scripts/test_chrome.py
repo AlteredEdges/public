@@ -23,6 +23,9 @@ PAGES = [
     ("gb/index.html", "../css/studio.css", "theme-gym-bingo"),
     ("gb/support.html", "../css/studio.css", "theme-gym-bingo"),
     ("gb/privacy-policy.html", "../css/studio.css", "theme-gym-bingo"),
+    ("pj/index.html", "../css/studio.css", "theme-pocket-judge"),
+    ("pj/support.html", "../css/studio.css", "theme-pocket-judge"),
+    ("pj/privacy-policy.html", "../css/studio.css", "theme-pocket-judge"),
 ]
 
 
